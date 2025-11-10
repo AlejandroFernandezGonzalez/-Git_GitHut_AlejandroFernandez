@@ -1,1 +1,3 @@
-print("HOLA MUNDO SOY ALEJANDRO")
+nombre = input("¿Cómo te llamas? ")
+print(f"Hola, {nombre}!")
+
